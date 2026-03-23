@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"humilitycontrol\startup_stm32f103xb.o"
+"humilitycontrol\main.o"
+"humilitycontrol\gpio.o"
+"humilitycontrol\adc.o"
+"humilitycontrol\stm32f1xx_it.o"
+"humilitycontrol\stm32f1xx_hal_msp.o"
+"humilitycontrol\stm32f1xx_hal_gpio_ex.o"
+"humilitycontrol\stm32f1xx_hal_adc.o"
+"humilitycontrol\stm32f1xx_hal_adc_ex.o"
+"humilitycontrol\stm32f1xx_hal.o"
+"humilitycontrol\stm32f1xx_hal_rcc.o"
+"humilitycontrol\stm32f1xx_hal_rcc_ex.o"
+"humilitycontrol\stm32f1xx_hal_gpio.o"
+"humilitycontrol\stm32f1xx_hal_dma.o"
+"humilitycontrol\stm32f1xx_hal_cortex.o"
+"humilitycontrol\stm32f1xx_hal_pwr.o"
+"humilitycontrol\stm32f1xx_hal_flash.o"
+"humilitycontrol\stm32f1xx_hal_flash_ex.o"
+"humilitycontrol\stm32f1xx_hal_exti.o"
+"humilitycontrol\stm32f1xx_hal_tim.o"
+"humilitycontrol\stm32f1xx_hal_tim_ex.o"
+"humilitycontrol\system_stm32f1xx.o"
+--strict --scatter "HumilityControl\HumilityControl.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "HumilityControl.map" -o HumilityControl\HumilityControl.axf
